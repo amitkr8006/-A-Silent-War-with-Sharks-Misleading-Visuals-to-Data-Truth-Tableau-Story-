@@ -1,0 +1,2 @@
+# -A-Silent-War-with-Sharks-Misleading-Visuals-to-Data-Truth-Tableau-Story-
+Storytelling-through-data project that intentionally uses misleading visuals to exaggerate shark-attack danger, then flips to the real narrative: context, human-driven causes, and coexistence solutions. Built as a Tableau story with a documented design rationale (axes, cumulative counts, colour psychology) and policy-focused recommendations.
